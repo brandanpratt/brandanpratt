@@ -8,7 +8,7 @@ I'm interested in practical software that makes everyday work easier, from relia
 
 **Open to freelance projects, contract work, and collaboration.**
 
-[![committers.top badge](https://user-badge.committers.top/the_bahamas_public/USERNAME.svg)](https://user-badge.committers.top/the_bahamas_public/brandanpratt)
+[![committers.top badge](https://user-badge.committers.top/the_bahamas_public/brandanpratt.svg)](https://user-badge.committers.top/the_bahamas_public/brandanpratt)
 
 ## Tech Stack
 
